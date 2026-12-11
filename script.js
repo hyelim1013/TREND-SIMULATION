@@ -35,9 +35,9 @@ const choiceActions = document.querySelector('.choice-actions');
 const choices = [...choiceActions.querySelectorAll('.choice-button')];
 
 const characterSprites = {
-  '체리': { still: 'character-w-s.png', walk: 'character-w-s-w.png' },
-  '베리': { still: 'character-m-s.png', walk: 'character-m-s-w.png' },
-  '포도': { still: 'character-a-s.png', walk: 'character-a-s-sw.png' },
+  '체리': { still: 'images/character/character-w-s.png', walk: 'images/character/character-w-s-w.png' },
+  '베리': { still: 'images/character/character-m-s.png', walk: 'images/character/character-m-s-w.png' },
+  '포도': { still: 'images/character/character-a-s.png', walk: 'images/character/character-a-s-sw.png' },
 };
 const CHOICE_TIME_MS = 13_000;
 const SHOP_RETIREMENT_WAIT_MS = {
@@ -94,18 +94,18 @@ const trends = [
       '허니버터칩, 이때 아니면 언제 먹어볼까?',
       '이번 유행, 직접 경험해볼까?',
     ],
-    [{ src: 'hpc-package.png', alt: '허니버터칩 과자 봉지' }],
+    [{ src: 'images/item/hpc-package.png', alt: '허니버터칩 과자 봉지' }],
     [
       storefront('달밤24', 'open', 0.45, 0.95, {
         open: imageAsset(
-          'hpc-orange-cs-open.png',
+          'images/shops/hpc-orange-cs-open.png',
           1916,
           821,
           [27, 19, 1883, 802],
           '허니버터칩을 판매 중인 달밤24 편의점',
         ),
         closed: imageAsset(
-          'hpc-orange-cs-close.png',
+          'images/shops/hpc-orange-cs-close.png',
           1916,
           821,
           [0, 0, 1882, 804],
@@ -114,14 +114,14 @@ const trends = [
       }),
       storefront('하루24', 'open', 0.45, 0.95, {
         open: imageAsset(
-          'hpc-green-cs-open.png',
+          'images/shops/hpc-green-cs-open.png',
           1919,
           820,
           [37, 25, 1886, 801],
           '허니버터칩을 판매 중인 하루24 편의점',
         ),
         soldout: imageAsset(
-          'hpc-green-cs-soldout.png',
+          'images/shops/hpc-green-cs-soldout.png',
           1918,
           820,
           [0, 31, 1884, 819],
@@ -141,20 +141,20 @@ const trends = [
       '이번 유행, 직접 경험해볼까?',
     ],
     [
-      { src: 'buldack-a.png', alt: '불닭볶음면' },
-      { src: 'buldack-b.png', alt: '불닭볶음면' },
+      { src: 'images/item/buldack-a.png', alt: '불닭볶음면' },
+      { src: 'images/item/buldack-b.png', alt: '불닭볶음면' },
     ],
     [
       storefront('불닭 편의점', 'open', 0.52, 0.92, {
         open: imageAsset(
-          'buldack-orange-cs-open.png',
+          'images/buldack/buldack-orange-cs-open.png',
           1774,
           887,
           [49, 63, 1754, 870],
           '영업 중인 불닭볶음면 편의점',
         ),
         soldout: imageAsset(
-          'buldack-orange-cs-soldout.png',
+          'images/buldack/buldack-orange-cs-soldout.png',
           1774,
           887,
           [0, 41, 1728, 870],
@@ -163,14 +163,14 @@ const trends = [
       }),
       storefront('매운맛 편의점', 'soldout', 0.52, 0.92, {
         open: imageAsset(
-          'buldack-green-cs-open.png',
+          'images/buldack/buldack-green-cs-open.png',
           1774,
           887,
           [47, 17, 1727, 868],
           '영업 중인 불닭볶음면 편의점',
         ),
         soldout: imageAsset(
-          'buldack-green-cs-soldout.png',
+          'images/buldack/buldack-green-cs-soldout.png',
           1774,
           887,
           [47, 40, 1726, 872],
@@ -190,22 +190,22 @@ const trends = [
       '달콤한 마카롱을 지금 사볼까?',
     ],
     [
-      { src: 'macaron-pink.png', alt: '분홍 마카롱' },
-      { src: 'macaron-mint.png', alt: '민트 마카롱' },
-      { src: 'macaron-purple.png', alt: '보라 마카롱' },
-      { src: 'macaron-choco.png', alt: '초콜릿 마카롱' },
+      { src: 'images/item/macaron-pink.png', alt: '분홍 마카롱' },
+      { src: 'images/item/macaron-mint.png', alt: '민트 마카롱' },
+      { src: 'images/item/macaron-purple.png', alt: '보라 마카롱' },
+      { src: 'images/item/macaron-choco.png', alt: '초콜릿 마카롱' },
     ],
     [
       storefront('마카롱 가게', 'open', 0.49, 0.94, {
         open: imageAsset(
-          'macaron-green-open.png',
+          'images/macaron/macaron-green-open.png',
           1774,
           887,
           [0, 14, 1772, 886],
           '영업 중인 마카롱 가게',
         ),
         closed: imageAsset(
-          'macaron-green-close.png',
+          'images/macaron/macaron-green-close.png',
           1774,
           887,
           [0, 9, 1773, 857],
@@ -214,14 +214,14 @@ const trends = [
       }),
       storefront('뚱카롱 전문점', 'open', 0.49, 0.94, {
         open: imageAsset(
-          'macaron-pruple-open.png',
+          'images/macaron/macaron-pruple-open.png',
           1774,
           887,
           [0, 11, 1773, 886],
           '영업 중인 뚱카롱 전문점',
         ),
         closed: imageAsset(
-          'macaron-purple-close.png',
+          'images/macaron/macaron-purple-close.png',
           1774,
           887,
           [0, 7, 1773, 856],
@@ -241,20 +241,20 @@ const trends = [
       '마라탕 한 그릇, 도전해볼까?',
     ],
     [
-      { src: 'malatang-a.png', alt: '마라탕 한 그릇' },
-      { src: 'malatang-b.png', alt: '마라탕 한 그릇' },
+      { src: 'images/item/malatang-a.png', alt: '마라탕 한 그릇' },
+      { src: 'images/item/malatang-b.png', alt: '마라탕 한 그릇' },
     ],
     [
       storefront('마라 식당', 'open', 0.55, 0.82, {
         open: imageAsset(
-          'malatang-green-open.png',
+          'images/malatang/malatang-green-open.png',
           1536,
           1024,
           [14, 40, 1519, 1009],
           '영업 중인 마라탕 식당',
         ),
         closed: imageAsset(
-          'malatang-green-close.png',
+          'images/malatang/malatang-green-close.png',
           1536,
           1024,
           [0, 33, 1520, 1023],
@@ -263,14 +263,14 @@ const trends = [
       }),
       storefront('마라 상회', 'closed', 0.55, 0.82, {
         open: imageAsset(
-          'malatang-red-open.png',
+          'images/malatang/malatang-red-open.png',
           1536,
           1024,
           [0, 0, 1521, 1023],
           '영업 중인 마라탕 가게',
         ),
         closed: imageAsset(
-          'malatang-red-close.png',
+          'images/malatang/malatang-red-close.png',
           1536,
           1024,
           [0, 21, 1521, 1023],
@@ -290,22 +290,22 @@ const trends = [
       '이번 유행, 직접 경험해볼까?',
     ],
     [
-      { src: 'breadnsticker-orange.png', alt: '포켓몬빵' },
-      { src: 'breadnsticker-.yellow.png', alt: '포켓몬빵' },
-      { src: 'sticker-mint.png', alt: '띠부띠부씰' },
-      { src: 'sticker-pink.png', alt: '띠부띠부씰' },
+      { src: 'images/item/breadnsticker-orange.png', alt: '포켓몬빵' },
+      { src: 'images/item/breadnsticker-.yellow.png', alt: '포켓몬빵' },
+      { src: 'images/item/sticker-mint.png', alt: '띠부띠부씰' },
+      { src: 'images/item/sticker-pink.png', alt: '띠부띠부씰' },
     ],
     [
       storefront('몽글마트', 'open', 0.53, 0.86, {
         open: imageAsset(
-          'breadnsticker-mint-cs-open.png',
+          'images/breadnsticker/breadnsticker-mint-cs-open.png',
           1536,
           1024,
           [0, 29, 1525, 993],
           '영업 중인 포켓몬빵 편의점',
         ),
         closed: imageAsset(
-          'breadnsticker-mint-cs-normal.png',
+          'images/breadnsticker/breadnsticker-mint-cs-normal.png',
           1536,
           1024,
           [0, 65, 1534, 959],
@@ -314,21 +314,21 @@ const trends = [
       }),
       storefront('별빛24', 'soldout', 0.53, 0.86, {
         open: imageAsset(
-          'breadnsticker-purple-cs-soldout.png',
+          'images/breadnsticker/breadnsticker-purple-cs-soldout.png',
           1536,
           1024,
           [0, 0, 1535, 1023],
           '오픈런으로 품절된 포켓몬빵 편의점',
         ),
         closed: imageAsset(
-          'breadnsticker-purple-cs-close.png',
+          'images/breadnsticker/breadnsticker-purple-cs-close.png',
           1536,
           1024,
           [0, 0, 1526, 1023],
           '유행이 지나 장사가 잘 되지 않아 문을 닫은 편의점',
         ),
         soldout: imageAsset(
-          'breadnsticker-purple-cs-soldout.png',
+          'images/breadnsticker/breadnsticker-purple-cs-soldout.png',
           1536,
           1024,
           [0, 0, 1535, 1023],
@@ -348,23 +348,23 @@ const trends = [
       '이번 유행, 직접 경험해볼까?',
     ],
     [
-      { src: 'tanghulu-strawberry.png', alt: '딸기 탕후루' },
-      { src: 'tanghulu-grape.png', alt: '청포도 탕후루' },
-      { src: 'tanghulu-orange.png', alt: '귤 탕후루' },
+      { src: 'images/item/tanghulu-strawberry.png', alt: '딸기 탕후루' },
+      { src: 'images/item/tanghulu-grape.png', alt: '청포도 탕후루' },
+      { src: 'images/item/tanghulu-orange.png', alt: '귤 탕후루' },
     ],
     [
       // 🔧 탕후루 가게 크기 조절 위치: storefront의 높이 비율, 너비 비율 값을 수정하세요.
       // 비율을 높이면 가게가 커지며, 화면 비율에 맞춰 실제 크기는 자동 제한됩니다.
       storefront('달콤꼬치', 'open', 0.47, 0.8, {
         open: imageAsset(
-          'tanghulu-brown-open.png',
+          'images/tanghulu/tanghulu-brown-open.png',
           1536,
           1024,
           [0, 0, 1534, 1023],
           '영업 중인 탕후루 가게',
         ),
         closed: imageAsset(
-          'tanghulu-brown-close.png',
+          'images/tanghulu/tanghulu-brown-close.png',
           1536,
           1024,
           [0, 0, 1517, 1009],
@@ -373,14 +373,14 @@ const trends = [
       }),
       storefront('과일별 탕후루', 'open', 0.47, 0.48, {
         open: imageAsset(
-          'tanghulu-purple-open.png',
+          'images/tanghulu/tanghulu-purple-open.png',
           1149,
           1368,
           [34, 49, 1120, 1349],
           '영업 중인 과일별 탕후루 가게',
         ),
         closed: imageAsset(
-          'tanghulu-purple-close.png',
+          'images/tanghulu/tanghulu-purple-close.png',
           1149,
           1368,
           [0, 17, 1132, 1367],
@@ -400,21 +400,21 @@ const trends = [
       '이번 유행, 놓치지 말고 경험해볼까?',
     ],
     [
-      { src: 'dubaichoco-broken.png', alt: '두바이 초콜릿' },
-      { src: 'dubaichoco-broken-green.png', alt: '피스타치오 두바이 초콜릿' },
-      { src: 'dubaichoco-mochi.png', alt: '두바이 쫀득 쿠키' },
+      { src: 'images/item/dubaichoco-broken.png', alt: '두바이 초콜릿' },
+      { src: 'images/item/dubaichoco-broken-green.png', alt: '피스타치오 두바이 초콜릿' },
+      { src: 'images/item/dubaichoco-mochi.png', alt: '두바이 쫀득 쿠키' },
     ],
     [
       storefront('몽글베이크', 'open', 0.62, 0.83, {
         open: imageAsset(
-          'dubaichoco-bakery-open.png',
+          'images/dubaichoco/dubaichoco-bakery-open.png',
           1536,
           1024,
           [0, 0, 1535, 1023],
           '영업 중인 두바이 초콜릿 베이커리',
         ),
         closed: imageAsset(
-          'dubaichoco-bakery-close.png',
+          'images/dubaichoco/dubaichoco-bakery-close.png',
           1536,
           1024,
           [0, 0, 1535, 1007],
@@ -423,14 +423,14 @@ const trends = [
       }),
       storefront('피스타치오 정원', 'open', 0.58, 0.8, {
         open: imageAsset(
-          'dubaichoco-cafe-open.png',
+          'images/dubaichoco/dubaichoco-cafe-open.png',
           1536,
           1024,
           [0, 15, 1521, 1023],
           '영업 중인 두바이 초콜릿 카페',
         ),
         sale: imageAsset(
-          'dubaichoco-cafe-sale.png',
+          'images/dubaichoco/dubaichoco-cafe-sale.png',
           1536,
           1024,
           [0, 0, 1505, 1007],
@@ -439,14 +439,14 @@ const trends = [
       }),
       storefront('온데이24', 'open', 0.6, 0.82, {
         open: imageAsset(
-          'dubaichoco-cs-open.png',
+          'images/dubaichoco/dubaichoco-cs-open.png',
           1536,
           1024,
           [0, 27, 1525, 1023],
           '영업 중인 두바이 초콜릿 편의점',
         ),
         sale: imageAsset(
-          'dubaichoco-cs-sale.png',
+          'images/dubaichoco/dubaichoco-cs-sale.png',
           1536,
           1024,
           [33, 45, 1504, 985],
@@ -466,20 +466,20 @@ const trends = [
       '이번 유행, 직접 경험해볼까?',
     ],
     [
-      { src: 'mochi-strawberry.png', alt: '딸기 찹쌀떡' },
-      { src: 'mochi-mango.png', alt: '망고 찹쌀떡' },
+      { src: 'images/item/mochi-strawberry.png', alt: '딸기 찹쌀떡' },
+      { src: 'images/item/mochi-mango.png', alt: '망고 찹쌀떡' },
     ],
     [
       storefront('모찌베리', 'open', 0.64, 0.52, {
         open: imageAsset(
-          'mochi-green-open.png',
+          'images/mochi/mochi-green-open.png',
           1158,
           1358,
           [0, 0, 1157, 1357],
           '영업 중인 모찌베리',
         ),
         closed: imageAsset(
-          'mochi-green-close.png',
+          'images/mochi/mochi-green-close.png',
           1158,
           1358,
           [0, 0, 1157, 1357],
@@ -488,14 +488,14 @@ const trends = [
       }),
       storefront('과일 찹쌀떡', 'open', 0.51, 0.72, {
         open: imageAsset(
-          'mochi-pink-open.png',
+          'images/mochi/mochi-pink-open.png',
           1536,
           1024,
           [39, 0, 1471, 989],
           '영업 중인 과일 찹쌀떡 가게',
         ),
         closed: imageAsset(
-          'mochi-pink-close.png',
+          'images/mochi/mochi-pink-close.png',
           1536,
           1024,
           [37, 0, 1469, 997],
@@ -504,21 +504,21 @@ const trends = [
       }),
       storefront('과일온', 'soldout', 0.52, 0.82, {
         open: imageAsset(
-          'mochi-traditional-open.png',
+          'images/mochi/mochi-traditional-open.png',
           1536,
           1024,
           [0, 16, 1535, 1009],
           '영업 중인 과일온',
         ),
         closed: imageAsset(
-          'mochi-traditional-close.png',
+          'images/mochi/mochi-traditional-close.png',
           1536,
           1024,
           [0, 15, 1535, 1009],
           '영업을 마친 과일온',
         ),
         soldout: imageAsset(
-          'mochi-traditional-soldout.png',
+          'images/mochi/mochi-traditional-soldout.png',
           1536,
           1024,
           [0, 15, 1535, 1011],
@@ -538,28 +538,28 @@ const trends = [
       '이번 유행, 직접 경험해볼까?',
     ],
     [
-      { src: 'chocomochi-kiwi.png', alt: '키위 초코모찌' },
-      { src: 'chocomochi-strawberry.png', alt: '딸기 초코모찌' },
-      { src: 'chocomochi-white.png', alt: '화이트 초코모찌' },
+      { src: 'images/item/chocomochi-kiwi.png', alt: '키위 초코모찌' },
+      { src: 'images/item/chocomochi-strawberry.png', alt: '딸기 초코모찌' },
+      { src: 'images/item/chocomochi-white.png', alt: '화이트 초코모찌' },
     ],
     [
       storefront('카카오벨', 'open', 0.58, 0.82, {
         open: imageAsset(
-          'chocomochi-black-open.png',
+          'images/chocomochi/chocomochi-black-open.png',
           1536,
           1024,
           [0, 4, 1511, 1003],
           '영업 중인 카카오벨',
         ),
         closed: imageAsset(
-          'chocomochi-black-close.png',
+          'images/chocomochi/chocomochi-black-close.png',
           1536,
           1024,
           [26, 14, 1519, 999],
           '영업을 마친 카카오벨',
         ),
         soldout: imageAsset(
-          'chocomochi-black-soldout.png',
+          'images/chocomochi/chocomochi-black-soldout.png',
           1536,
           1024,
           [0, 15, 1511, 1023],
@@ -568,21 +568,21 @@ const trends = [
       }),
       storefront('온데이 초코점', 'soldout', 0.58, 0.82, {
         open: imageAsset(
-          'chocomochi-white-open.png',
+          'images/chocomochi/chocomochi-white-open.png',
           1536,
           1024,
           [0, 0, 1535, 1023],
           '영업 중인 초코모찌 가게',
         ),
         closed: imageAsset(
-          'chocomochi-white-close.png',
+          'images/chocomochi/chocomochi-white-close.png',
           1536,
           1024,
           [0, 0, 1535, 1011],
           '영업을 마친 초코모찌 가게',
         ),
         soldout: imageAsset(
-          'chocomochi-white-soldout.png',
+          'images/chocomochi/chocomochi-white-soldout.png',
           1536,
           1024,
           [0, 0, 1535, 1011],
@@ -647,7 +647,7 @@ const timelineItems = [
     year: '2014',
     displayName: '허니버터칩',
     description: '2014년 8월 출시. 3개월 만에 매출 50억 원 돌파와 품귀 현상 보도',
-    image: 'hpc-package.png',
+    image: 'images/item/hpc-package.png',
     sources: [{
       label: '연합뉴스 · 2014.11.03',
       url: 'https://www.yna.co.kr/view/AKR20141103060500030',
@@ -657,7 +657,7 @@ const timelineItems = [
     year: '2017~2019 무렵',
     displayName: '마라탕',
     description: '재료와 맵기를 고르는 방식, 매운맛이 특징으로 언급',
-    image: 'malatang-a.png',
+    image: 'images/item/malatang-a.png',
     sources: [{
       label: '아트인사이트 · 2019.09.09',
       url: 'https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wcFZpbk5DMnZWc3ZnTE40Vk02WXV1Nm85LXM2X1lFMHp2SC1mX2tDMVRMSnRYQlBFRGczdTRXUmNjNjhqN0lSdHZIVG9Xc2M5YmpVNGlOZFNGSnhTb0lXdQ?oc=5',
@@ -667,7 +667,7 @@ const timelineItems = [
     year: '2018~2019',
     displayName: '흑당 버블티',
     description: '대만발 흑당 음료가 국내 음료 시장의 화제로 보도',
-    image: 'milktea-a.png',
+    image: 'images/item/milktea-a.png',
     sources: [{
       label: '녹색경제신문 · 2019.12.16',
       url: 'https://news.google.com/rss/articles/CBMiY0FVX3lxTE16X1NzSnBQTGtGZVNPa1ZtSU1KeW53RW9Qb2haT2lhOHJTdEZ3TncxRFVLSVhBUHpiUlpmaVF3Xzd2R0tuanQ3LURHelRnUGJ5N0xSWFNWTVgxUGxOelc1eGZQOA?oc=5',
@@ -677,7 +677,7 @@ const timelineItems = [
     year: '2020',
     displayName: '크로플',
     description: '크루아상 생지를 와플 기계에 굽는 방식이 집콕·홈베이킹과 함께 확산',
-    image: 'crofle-original.png',
+    image: 'images/item/crofle-original.png',
     sources: [{
       label: '헤럴드경제 · 2020.10.09',
       url: 'https://news.google.com/rss/articles/CBMiVEFVX3lxTE96WXpKR0VBY2liMXVia29DMHZGVmZVbi1XamI1cHJBYnFnNHZrUTRxcVRlT3pIQzdtaEVXSk44TlhPZmlkbld3cUxaLWtTNDV2UklCOA?oc=5',
@@ -687,7 +687,7 @@ const timelineItems = [
     year: '2020',
     displayName: '달고나 커피',
     description: '집에서 만드는 레시피와 온라인 공유를 통해 코로나19 시기에 확산',
-    image: 'dalgona-cup.png',
+    image: 'images/item/dalgona-cup.png',
     sources: [{
       label: '푸드아이콘 · 2020.06.16',
       url: 'https://news.google.com/rss/articles/CBMia0FVX3lxTFBRZW5XajY1RUJmNUROaFh0ZGdTc0czT2RCQUJVN2FMVVlJMklIaURnRVRzd3hsOUJuNFhzRGJyeUo1WnFjdDREUWhZTlRHbGlIQXBEZWVWWkY5cTh3WlNIVnJhRlliS3hSdkI4?oc=5',
@@ -697,7 +697,7 @@ const timelineItems = [
     year: '2022년 2월',
     displayName: '포켓몬빵·띠부씰',
     description: '재출시 첫 주 150만 개 이상 판매 보도. 추억과 스티커 수집이 주목을 받음',
-    image: 'breadnsticker-orange.png',
+    image: 'images/item/breadnsticker-orange.png',
     sources: [{
       label: '녹색경제신문 · 2022.03.03',
       url: 'https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpZS1mQUQ5bGVJUmkxRWY5bFF0OElZQXF0Y0Y3TE5hbjRtSUJpcUxzcFFyUldtbE5PR0tseHZKb0dMY3F5a2thQXNFSHdMckh3Sk9XeXo2WGdSR05XSFQ2TXM1dWNHaW41?oc=5',
@@ -707,7 +707,7 @@ const timelineItems = [
     year: '2023',
     displayName: '탕후루',
     description: '매장과 소비자 관심이 커진 뒤, 관심 하락과 폐업 증가도 보도',
-    image: 'tanghulu-grape.png',
+    image: 'images/item/tanghulu-grape.png',
     sources: [{
       label: 'The PR · 2024.07.02',
       url: 'https://news.google.com/rss/articles/CBMiakFVX3lxTE1VRHpGb1FZRHpBOTExNVZadmxseU9tZE9zZ2V5YllhbVljV2RCcmtnS0RtdmpJX1E0am5qUmQydGZEYTR1ZzNJSUdxNzVJWndEVHhrOG1rUlB1MHF5NEE0bWNyWi00eDJPcUHSAW5BVV95cUxNWnVpaHNZazF3cWxhckNTX1IwV3N3OEF6YUptaUg3dkZQSEprMUJIVmxpRUMyQUVvdUZuZm5qUDJGSzNrcUtUQXFWXzNlQ1lJbFBuQVZFZnUzVTE3OGdBQmdaQzFkd3NfajMyMGFZZw?oc=5',
@@ -717,7 +717,7 @@ const timelineItems = [
     year: '2023년 6월',
     displayName: '먹태깡',
     description: '출시 25일 만에 195만 봉 판매와 품귀 현상이 보도',
-    image: 'mchip-package.png',
+    image: 'images/item/mchip-package.png',
     sources: [{
       label: '연합뉴스 · 2023.07.21',
       url: 'https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XUWJGMjk5b1JuWmRhUTlIZFlLNHE4R1R3MjlhN0NJWU05cHd3TmNCRlhqaGVRZzZHRUJ2R0Rja0w4c3RRNEFTVmV6ejI3VVpaRWFONTNtQWtnX2vSAWBBVV95cUxOQWF5TGhOTkF0RmlnUUY5ckc3eGZNWEl2cmZFVE5wdUZ4QTZGenpodVlGLWxJTUtjSzRMZVJPUHZGcHQzLU5ESUdDd3pmRW1FTHhHeF9NdW9ac1piMmhoblo?oc=5',
@@ -727,7 +727,7 @@ const timelineItems = [
     year: '2024',
     displayName: '요아정',
     description: '토핑 조합을 고르는 콘텐츠와 SNS 공유가 인기 요인으로 소개됨',
-    image: 'yoajung-berry.png',
+    image: 'images/item/yoajung-berry.png',
     sources: [{
       label: '캐릿 · 2024.08.19',
       url: 'https://news.google.com/rss/articles/CBMiQEFVX3lxTE1YdEI1MkVhOEY1MkhxWlAtbzhBei01bnFtOEY4UTRHRmVSTWd4VmZRZ1ZvQmYzZFU4T1BUSndjSzA?oc=5',
@@ -737,7 +737,7 @@ const timelineItems = [
     year: '2024년 여름',
     displayName: '두바이 초콜릿',
     description: '해외 TikTok 확산 뒤 국내 편의점 제품의 품귀와 판매가 보도',
-    image: 'dubaichoco-broken.png',
+    image: 'images/item/dubaichoco-broken.png',
     sources: [
       {
         label: '뉴시스 · 2024.07.08',
@@ -753,7 +753,7 @@ const timelineItems = [
     year: '2024년 하반기',
     displayName: '스웨디시 젤리',
     description: '해외 젤리의 식감·먹방 콘텐츠가 화제가 되고 국내 편의점 판매가 시작',
-    image: 'swedishjelly.png',
+    image: 'images/item/swedishjelly.png',
     sources: [{
       label: '헤럴드경제 · 2024.10.01',
       url: 'https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JMUJiczVFNmNqc0NoQjVHSmVuSDNWT0pjbzNYLW1TU0Izb2JENm12UE14b2MwUjdkQW4tbWJsZFRJRkpSdDJxQ2VUcEJEcGd0RncycA?oc=5',
@@ -763,7 +763,7 @@ const timelineItems = [
     year: '2025년 여름',
     displayName: '컵빙수',
     description: '메가MGC커피 상품이 출시 뒤 넉 달간 900만 개 판매됐다고 보도',
-    image: 'cupbingsu-mango.png',
+    image: 'images/item/cupbingsu-mango.png',
     sources: [{
       label: '뉴시스 · 2025.09.05',
       url: 'https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HbDh1QW4yeXlyVF93UThnS3VtZGVNZmxCeXdkV09oYVlOdlQ2Tjl5NTNrNldtR1ZMdDdJQmtEM3cxSUN0Mi1zUEhMdmIxLVdfT1JodzVnOVY5UDNBcGdNQtIBeEFVX3lxTE1ZLS0wVDNQOHR6YTBVQm9oMURUQlQyWkNaNm8zRmZuZ3BZc0puUmJtWG1NcTN2czJtS285c1VQc3QyWTRaNzBQVlpfYTkwcmtja0FpN2I5Ums5NEpiangyUndhM2tmSnlxRWFfOEtBLUpsUmFaMW5JSA?oc=5',
@@ -773,7 +773,7 @@ const timelineItems = [
     year: '2025년 하반기~2026년 초',
     displayName: '두쫀쿠',
     description: '두바이 초콜릿을 변형한 디저트가 SNS와 매장 출시를 통해 확산',
-    image: 'dubaichoco-mochi.png',
+    image: 'images/item/dubaichoco-mochi.png',
     sources: [{
       label: '조선비즈 · 2025.12.23',
       url: 'https://news.google.com/rss/articles/CBMihgFBVV95cUxNOWlpNXFGVDFvajZJYm5fQ2NrdWR2bGluSklwa0dISmNEaWVrLUMybTlub3Rhb1F5Z2VKcDVlOHd1enYtOUkyeGUxZ0ltVjVoZWxtQ1EyYTI4UU1yYUFKX205NmZvbFBBLXN4TWhwNHVReG0yeWF0ZEMxMV9BMElvZDdOLVJrd9IBmgFBVV95cUxOSVpremwtbDBXcDFVWnhaOTV1b21zRHN6RC1GM1ZxZFUxVjd2Q0wyQWpRRU0yZUxiM3I2WnVBdF9kSUgtV0czRnFqOGh0b3dHWjZjcDRRaUhfQmRPaHpNQ3ZtNzItWng0cVkzNHEzREl4cUl2dTRON2lOTW5vSXUxRXJJRzRkbklpMFlLOWtz?oc=5',
@@ -783,7 +783,7 @@ const timelineItems = [
     year: '2026',
     displayName: '우베 상품',
     description: '국내 출시와 SNS 관심이 언급됐으나, 전국적 유행 시점으로 단정하지는 않음',
-    images: ['ubae-icecream.png', 'ubae-baverage.png'],
+    images: ['images/item/ubae-icecream.png', 'images/item/ubae-baverage.png'],
     sources: [{
       label: '포항공대신문 · 2026.05.27',
       url: 'https://news.google.com/rss/articles/CBMibkFVX3lxTE5iRmFKN0lOcTgzZzBEZVJadV9odjg1YzRQeWxRUmRSdkVnN1RPWEZqSHdkSTJIYVN4X0cxcUVEbGwxNjV1VmVxOGVpZnNTOW9WTS1nSDRCWXBtSTJGemd1YWNGM1A2YWRyd0FCNVNR?oc=5',
@@ -793,7 +793,7 @@ const timelineItems = [
     year: '2026년 8~9월',
     displayName: '한정선 과일 찹쌀떡',
     description: 'SNS 화제와 매장 대기 행렬이 보도',
-    image: 'mochi-strawberry.png',
+    image: 'images/item/mochi-strawberry.png',
     sources: [{
       label: '뉴시스 · 2026.10.07',
       url: 'https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OSEhyY3BUeUZEZFVBc3BSUURSUVJtZGgwNnliNWNYZEx5bEU3bmptSGdDQzlHV3FEYmVuN0N5M25QWWlwOXZpV21kSURLd3dYQUk2Z3lhTWNXN1dqNFZpa9IBeEFVX3lxTE5KV2JvOFliUFhXV3hyM1ZDQjZROHNLNE1xVDRkVmVvLVJ4MUNTV2gxVzdEbkwtSUtEdTRpaFB5Z2JBaTZnTTRZUGxnTjZIMlZEeWV6R3d3d3RtVFU3ZzhLRFU4Q2pidFllQXE4RVhEcWM5WlU1UkE3TQ?oc=5',
@@ -803,7 +803,7 @@ const timelineItems = [
     year: '2026년 9월 이후 보도',
     displayName: '고디바 초코모찌',
     description: '한정 판매와 매장 대기 행렬이 보도',
-    image: 'chocomochi-kiwi.png',
+    image: 'images/item/chocomochi-kiwi.png',
     sources: [{
       label: '연합뉴스TV · 2026.10.10',
       url: 'https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5d2Vtc1FSSlB2Mm4waVJmeDdQdjByQUxjS1dfRWVNUF9jWHAxeGV0Mk5YUTEyWGRMT3BuYjRvR3RQeDVZc29uNmRwai0tUkhvNVpiMjJvOUllc01MN0N1ZFJfY1B3NE0?oc=5',
@@ -850,7 +850,7 @@ const insightEvidence = {
   impact: [
     {
       title: '소비자 · 구매자의\n기대와 피로',
-      image: 'trash-poster-b.png',
+      image: 'images/item/trash-poster-b.png',
       alt: '소비자 관점 아이템 이미지',
       detail: '-소외될까봐 참여하는 심리\n\n-물품을 구하기 위한 시간과 추가 지출\n\n엠브레인 트렌드모니터의 2026년 조사에서 전국 만 13~59세 남녀 1,000명 중 79.0%는 디저트 트렌드가 너무 빠르게 바뀐다고 답했습니다. 58.7%는 유행 디저트를 먹어보고 싶다고 답했고, 50.8%는 SNS 유행 디저트를 근처에서 판매하면 구매해 먹어본다고 답했습니다.',
       additional: '유행에서 소외될까 봐 참여하는 심리가 작용할 수 있습니다. 이는 조사 응답을 바탕으로 한 해석입니다.\n먹태깡 취재에서는 품절로 여러 편의점을 찾아다닌 구매 후기와 정가보다 1,000~2,000원 비싼 웃돈 거래가 보도됐습니다. 찾아다니는 시간과 추가 지출이 생길 수 있음을 보여주는 사례입니다.',
@@ -859,7 +859,7 @@ const insightEvidence = {
     },
     {
       title: '소상공인\n·\n관심 이후의 운영',
-      image: 'trash-poster-a.png',
+      image: 'images/item/trash-poster-a.png',
       alt: '가게 안내지를 그린 프로젝트 이미지',
       detail: '-관심 감소 이후의 운영 부담과 빠른 재고 변화\n\n-폐업·업종 변경\n\n탕후루 업종 사례에서 2023년 신규 매장은 1,352곳으로 보도됐습니다. BC카드 가맹점 매출 지수는 2023년 9월 정점 이후 하락했습니다.',
       additional: '관심이 줄어든 뒤에도 재고·임대료 등 운영 부담이 이어질 수 있고, 폐업이나 업종 변경 사례가 보도됐습니다. 탕후루 가게 폐업은 2024년 1월 11곳, 2월 16곳, 3월 28곳, 4월 49곳, 5월 43곳으로 집계됐고, 6월은 17일까지 34곳입니다.',
@@ -869,8 +869,8 @@ const insightEvidence = {
     {
       title: '환경과 지역 사회',
       images: [
-        { src: 'trash-plastic-cup.png', alt: '버려진 플라스틱 컵 이미지' },
-        { src: 'trash-stick-a.png', alt: '꼬치 막대 프로젝트 이미지' },
+        { src: 'images/item/trash-plastic-cup.png', alt: '버려진 플라스틱 컵 이미지' },
+        { src: 'images/item/trash-stick-a.png', alt: '꼬치 막대 프로젝트 이미지' },
       ],
       detail: '-무단투기와 폐기물 증가\n\n-청소 · 환경 부담\n\n2023년 홍대와 대구 동성로 현장 보도에서 버려진 탕후루 꼬치와 컵, 꼬치 분리·수거의 어려움이 확인됐습니다.',
       additional: '국민일보는 홍대 인근에 버려진 꼬치와 종이컵, 끈적한 설탕 시럽과 개미·날파리 문제를 현장 취재했습니다. 탕후루를 판매하지 않는 주변 상인도 쓰레기를 수시로 치워야 하는 상황이 보도됐습니다.',
@@ -881,56 +881,56 @@ const insightEvidence = {
   closure: [
     {
       title: '영업 종료 이미지',
-      image: 'hpc-orange-cs-close.png',
-      beforeImage: 'hpc-orange-cs-open.png',
+      image: 'images/shops/hpc-orange-cs-close.png',
+      beforeImage: 'images/shops/hpc-orange-cs-open.png',
       alt: '실제 점포 사진이 아닌 시뮬레이션용 영업 종료 편의점 이미지',
       detail: '이 그림은 시뮬레이션용 상태 이미지이며 실제 매장 사진이나 특정 점포의 폐업 기록이 아닙니다. 실제 업종 사례는 탕후루 매장의 개·폐업 보도를 참고하세요.',
       source: '이미지 출처: 프로젝트 시뮬레이션 에셋. 보도 자료는 그림 속 매장과 무관한 탕후루 업종 사례입니다.',
       sources: [
-        { label: '시뮬레이션용 이미지 파일 (실제 매장 사진 아님)', url: 'hpc-orange-cs-close.png' },
+        { label: '시뮬레이션용 이미지 파일 (실제 매장 사진 아님)', url: 'images/shops/hpc-orange-cs-close.png' },
         ...evidenceSources.merchant,
       ],
     },
     {
       title: '품절 이미지',
-      image: 'hpc-green-cs-soldout.png',
-      beforeImage: 'hpc-green-cs-open.png',
+      image: 'images/shops/hpc-green-cs-soldout.png',
+      beforeImage: 'images/shops/hpc-green-cs-open.png',
       alt: '실제 점포 사진이 아닌 시뮬레이션용 품절 편의점 이미지',
       detail: '이 그림은 시뮬레이션용 품절 상태 이미지입니다. 품절을 실제 폐업이나 특정 점포 사례로 해석하지 않습니다.',
       source: '이미지 출처: 프로젝트 시뮬레이션 에셋. 보도 자료는 그림 속 매장과 무관한 탕후루 업종 사례입니다.',
       sources: [
-        { label: '시뮬레이션용 이미지 파일 (실제 매장 사진 아님)', url: 'hpc-green-cs-soldout.png' },
+        { label: '시뮬레이션용 이미지 파일 (실제 매장 사진 아님)', url: 'images/shops/hpc-green-cs-soldout.png' },
         ...evidenceSources.merchant,
       ],
     },
     {
       title: '영업 종료 이미지',
-      image: 'dubaichoco-bakery-close.png',
-      beforeImage: 'dubaichoco-bakery-open.png',
+      image: 'images/dubaichoco/dubaichoco-bakery-close.png',
+      beforeImage: 'images/dubaichoco/dubaichoco-bakery-open.png',
       alt: '실제 점포 사진이 아닌 시뮬레이션용 베이커리 영업 종료 이미지',
       detail: '이 그림은 시뮬레이션용 상태 이미지이며 실제 베이커리나 특정 점포의 폐업을 묘사하지 않습니다. 실제 업종 사례는 탕후루 매장의 개·폐업 보도에서 확인할 수 있습니다.',
       source: '이미지 출처: 프로젝트 시뮬레이션 에셋. 보도 자료는 그림 속 매장과 무관한 탕후루 업종 사례입니다.',
       sources: [
-        { label: '시뮬레이션용 이미지 파일 (실제 매장 사진 아님)', url: 'dubaichoco-bakery-close.png' },
+        { label: '시뮬레이션용 이미지 파일 (실제 매장 사진 아님)', url: 'images/dubaichoco/dubaichoco-bakery-close.png' },
         ...evidenceSources.merchant,
       ],
     },
     {
       title: '할인 판매 이미지',
-      image: 'dubaichoco-cafe-sale.png',
-      beforeImage: 'dubaichoco-cafe-open.png',
+      image: 'images/dubaichoco/dubaichoco-cafe-sale.png',
+      beforeImage: 'images/dubaichoco/dubaichoco-cafe-open.png',
       alt: '실제 점포 사진이 아닌 시뮬레이션용 할인 판매 카페 이미지',
       detail: '이 그림은 시뮬레이션용 할인 상태 이미지이며 실제 특정 카페의 가격이나 판매 상황을 나타내지 않습니다.',
       source: '이미지 출처: 프로젝트 시뮬레이션 에셋. 실제 매장 사례와는 별개의 그림입니다.',
       sources: [
-        { label: '시뮬레이션용 이미지 파일 (실제 매장 사진 아님)', url: 'dubaichoco-cafe-sale.png' },
+        { label: '시뮬레이션용 이미지 파일 (실제 매장 사진 아님)', url: 'images/dubaichoco/dubaichoco-cafe-sale.png' },
       ],
     },
   ],
   remnant: [
     {
       title: '거리의 포장 흔적',
-      image: 'trash-plastic.png',
+      image: 'images/item/trash-plastic.png',
       alt: '거리 포장 흔적을 표현한 프로젝트 이미지',
       detail: '개별 포장과 장식적인 포장이 늘면서 일회용 플라스틱 용기와 비닐도 생활 폐기물로 쌓입니다.\n환경부와 관련 업계는 포장·배달 용기 사용을 줄이기 위한 협약을 맺기도 했습니다.',
       source: '현장 보도 사례이며 전국 배출량이나 청소 비용을 뜻하지 않습니다.',
@@ -938,7 +938,7 @@ const insightEvidence = {
     },
     {
       title: '플라스틱 컵',
-      image: 'trash-plastic-cup.png',
+      image: 'images/item/trash-plastic-cup.png',
       alt: '플라스틱 컵을 표현한 프로젝트 이미지',
       detail: '유동 인구가 많은 성수동 연무장길에서는 플라스틱 음료 컵이 거리 곳곳에 버려지는 문제가 보도됐습니다.\n성동구는 무단 투기를 줄이기 위해 컵 전용 수거함을 설치했습니다.',
       source: '현장 취재 사례입니다.',
@@ -946,7 +946,7 @@ const insightEvidence = {
     },
     {
       title: '꼬치',
-      image: 'trash-stick-a.png',
+      image: 'images/item/trash-stick-a.png',
       alt: '탕후루 꼬치를 표현한 프로젝트 이미지',
       detail: '대구 동성로 환경미화원이 꼬치에 찔린 경험과 꼬치를 분리·수거하는 어려움을 전한 현장 보도가 있습니다.\n탕후루 판매점의 꼬치 수거함 설치와 인근 상점의 ‘노탕후루존’이 생기기도 했습니다.',
       source: '현장 취재 내용이며 전국 청소 인력의 경험이나 비용으로 확대하지 않습니다.',
@@ -954,7 +954,7 @@ const insightEvidence = {
     },
     {
       title: '수거함과 거리 안내',
-      image: 'trash-poster-a.png',
+      image: 'images/item/trash-poster-a.png',
       alt: '거리 안내지를 표현한 프로젝트 이미지',
       detail: '유행 업종의 가게가 빠르게 늘었다가 사라진 사례는 탕후루뿐이 아닙니다.\n연합뉴스는 서울의 대만식 카스텔라 전문점 122곳 중 84곳이 폐업하거나 업종을 바꾼 것으로 보도했습니다.\n가게에 남은 임대·양도 안내와 홍보물은 이런 상권 변화의 흔적이 될 수 있습니다.',
       source: '보도에 나온 현장 사례로, 모든 매장이나 지역의 상황을 뜻하지 않습니다.',
@@ -1162,10 +1162,10 @@ function showScreen(screenToShow, screenToHide) {
 function makeParallaxTiles() {
   parallaxLayers.forEach((layer) => {
     const imagePath = layer.classList.contains('city-layer')
-      ? 'be-move-street-city.png'
+      ? 'images/background/be-move-street-city.png'
       : layer.classList.contains('forest-layer')
-        ? 'bg-move-street-forest.png'
-        : 'bg-move-street-only.png';
+        ? 'images/background/bg-move-street-forest.png'
+        : 'images/background/bg-move-street-only.png';
     for (let index = 0; index < 4; index += 1) {
       const tile = document.createElement('img');
       tile.className = `parallax-tile${index % 2 ? ' is-mirrored' : ''}`;
@@ -1537,7 +1537,7 @@ function buildTimelinePanel() {
   const timelineCards = timelineItems.map((item, itemIndex) => {
     const itemImages = item.images ?? (item.image ? [item.image] : []);
     const sparkles = Array.from({ length: 4 }, () =>
-      '<img src="sparkle-particle.svg" alt="" />',
+      '<img src="images/sparkle-particle.svg" alt="" />',
     ).join('');
     return `
       <article
@@ -2093,7 +2093,7 @@ function renderInsightPanels() {
         <button class="summary-replay" id="insight-replay" type="button" disabled aria-hidden="true">시뮬레이션 다시 하기</button>
         <div class="summary-easteregg-wrap">
           <div class="easteregg-talk" id="easteregg-talk" role="status" aria-live="polite" hidden>
-            <img src="easteregg-talk.png" alt="" aria-hidden="true" />
+            <img src="images/easteregg-talk.png" alt="" aria-hidden="true" />
             <span>하나의 폐업한 가게를 연속 3번 클릭하면 재밌는 비밀이..?!</span>
           </div>
           <button
@@ -2104,12 +2104,12 @@ function renderInsightPanels() {
             aria-expanded="false"
           >
             <span class="summary-easteregg-particles" aria-hidden="true">
-              <img src="sparkle-particle.svg" alt="" />
-              <img src="sparkle-particle.svg" alt="" />
-              <img src="sparkle-particle.svg" alt="" />
-              <img src="sparkle-particle.svg" alt="" />
+              <img src="images/sparkle-particle.svg" alt="" />
+              <img src="images/sparkle-particle.svg" alt="" />
+              <img src="images/sparkle-particle.svg" alt="" />
+              <img src="images/sparkle-particle.svg" alt="" />
             </span>
-            <img class="summary-easteregg-image" src="easteregg.png" alt="" />
+            <img class="summary-easteregg-image" src="images/easteregg.png" alt="" />
           </button>
         </div>
       </div>
@@ -2273,7 +2273,11 @@ function stepInsightPanelWithStreetTransition(
     targetPanel.classList.remove('is-transition-target');
     if (direction > 0) {
       sourcePanel.classList.add('is-sidewalk-at-bottom');
-      targetPanel.classList.add('is-sidewalk-at-bottom');
+      if (isConnectorTransition) {
+        targetPanel.classList.remove('is-sidewalk-at-bottom');
+      } else {
+        targetPanel.classList.add('is-sidewalk-at-bottom');
+      }
     } else {
       sourcePanel.classList.remove('is-sidewalk-at-bottom');
       targetPanel.classList.remove('is-sidewalk-at-bottom');
